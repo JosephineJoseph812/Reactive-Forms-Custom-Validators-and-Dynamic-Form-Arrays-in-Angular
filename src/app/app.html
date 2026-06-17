@@ -1,0 +1,30 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-lg-8">
+      <!-- Header -->
+      <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-white mb-2">Day 5 Lab Assignments</h1>
+        <p class="text-secondary">Reactive Forms, Custom Validators, and Dynamic Form Arrays in Angular</p>
+        
+        <!-- Navigation -->
+        <div class="d-inline-flex p-1 bg-dark bg-opacity-50 rounded-4 border border-secondary border-opacity-25 mt-4">
+          <ul class="nav nav-pills" id="main-nav">
+            <li class="nav-item">
+              <a class="nav-link" routerLink="/register" routerLinkActive="active" id="nav-register">
+                <i class="bi bi-person-plus-fill me-2"></i>Register
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" routerLink="/login" routerLinkActive="active" id="nav-login">
+                <i class="bi bi-box-arrow-in-right me-2"></i>Login
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Component Content -->
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
